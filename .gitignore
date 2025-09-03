@@ -1,26 +1,27 @@
-# Virtual environments
-venv/
-.venv/
-
-# Python cache
+# --- Python build/cache ---
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# OS files
+# --- Virtual environments ---
+venv/
+.venv/
+
+# --- OS / IDE files ---
 .DS_Store
 Thumbs.db
-
-# Environment / IDE
-*.env
 *.vscode/
 *.idea/
 
-# Lock files (optional, keep if needed)
+# --- Dependencies / lock ---
 uv.lock
 
-# Large ML models (optional, if you don’t want them in repo)
+# --- Machine learning models (too large for GitHub normal repo) ---
 *.h5
 *.keras
 *.ckpt
+
+# --- Local image/data folders ---
+images/
+predicting_images/
